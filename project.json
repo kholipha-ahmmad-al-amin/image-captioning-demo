@@ -1,0 +1,8 @@
+{
+  "category": "ai",
+  "name": "image-captioning-demo",
+  "title": "Image Captioning Demo",
+  "description": "Demonstrates a small image captioning workflow.",
+  "stack": "Python, TensorFlow, PIL, Gradio",
+  "kind": "python"
+}
